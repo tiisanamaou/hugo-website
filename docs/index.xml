@@ -71,6 +71,56 @@
 </description>
         </item>
         <item>
+        <title>ターミナルアプリGhosttyを使ってみた</title>
+        <link>https://tiisanamaou.github.io/post/ghostty/</link>
+        <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+        
+        <guid>https://tiisanamaou.github.io/post/ghostty/</guid>
+        <description>&lt;h2 id=&#34;インストールせずに使用する&#34;&gt;インストールせずに使用する&lt;/h2&gt;
+&lt;p&gt;下記のページからAppImageをダウンロードする&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://ghostty.org/&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;https://ghostty.org/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a class=&#34;link&#34; href=&#34;https://github.com/pkgforge-dev/ghostty-appimage/releases&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;
+    &gt;https://github.com/pkgforge-dev/ghostty-appimage/releases&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;一度起動すると下記の場所に設定ファイルが作成される&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;/home/mao/.config/ghostty/config.ghostty&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;ターミナルを半透明にする設定&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;config.ghostty&lt;/li&gt;
+&lt;/ul&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;div class=&#34;chroma&#34;&gt;
+&lt;table class=&#34;lntable&#34;&gt;&lt;tr&gt;&lt;td class=&#34;lntd&#34;&gt;
+&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code&gt;&lt;span class=&#34;lnt&#34;&gt;1
+&lt;/span&gt;&lt;span class=&#34;lnt&#34;&gt;2
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class=&#34;lntd&#34;&gt;
+&lt;pre tabindex=&#34;0&#34; class=&#34;chroma&#34;&gt;&lt;code class=&#34;language-fallback&#34; data-lang=&#34;fallback&#34;&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;background-opacity = 0.8
+&lt;/span&gt;&lt;/span&gt;&lt;span class=&#34;line&#34;&gt;&lt;span class=&#34;cl&#34;&gt;background-blur-radius = 10
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;ul&gt;
+&lt;li&gt;background-opacity 透明度&lt;/li&gt;
+&lt;li&gt;background-blur-radius 背景ぼかし&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;img src=&#34;./post/ghostty/060-01.png&#34;
+	width=&#34;3840&#34;
+	height=&#34;2160&#34;
+	srcset=&#34;./post/ghostty/060-01_hu_1995d8d75b345b4d.png 480w, ./post/ghostty/060-01_hu_cca9c3fd06e8398d.png 1024w&#34;
+	loading=&#34;lazy&#34;
+	
+	
+		class=&#34;gallery-image&#34; 
+		data-flex-grow=&#34;177&#34;
+		data-flex-basis=&#34;426px&#34;
+	
+&gt;&lt;/p&gt;
+</description>
+        </item>
+        <item>
         <title>メインPCで使用しているUbuntuDesktop24.04.5を26.04.1にアップグレードする</title>
         <link>https://tiisanamaou.github.io/post/ubuntu24-04-5-ubuntu26-04-1/</link>
         <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
