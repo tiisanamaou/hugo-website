@@ -1,6 +1,6 @@
 ---
 title: ProxmoxのCPUが再起動したら故障して起動しなくなった
-date: 2026-12-28
+date: 2026-12-28T10:20:00+09:00
 slug: proxmox-cpu-died
 categories:
     - Proxmox

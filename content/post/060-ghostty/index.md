@@ -1,6 +1,6 @@
 ---
 title: ターミナルアプリGhosttyを使ってみた
-date: 2026-12-28
+date: 2026-12-28T11:40:00+09:00
 slug: ghostty
 categories:
     - Ghostty
