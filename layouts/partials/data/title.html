@@ -8,7 +8,12 @@
     {{ $pages := where .Site.RegularPages "Section" "in" .Site.Params.mainSections }}
     {{ $notHidden := where .Site.RegularPages "Params.hidden" "!=" true }}
     {{ $filtered := ($pages | intersect $notHidden) }}
+    <!-- 更新日時順へ変更 -->
+    {{/*
     {{ $pag := .Paginate ($filtered) }}
+    */}}
+    <!-- 更新日時順へ変更 -->
+    {{ $pag := .Paginate ($filtered.ByLastmod.Reverse) }}
 
     {{ if .Paginator.HasPrev }}
         <!-- Paginated. Append page number to title -->

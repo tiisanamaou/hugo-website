@@ -2,7 +2,12 @@
     {{ $pages := where .Site.RegularPages "Type" "in" .Site.Params.mainSections }}
     {{ $notHidden := where .Site.RegularPages "Params.hidden" "!=" true }}
     {{ $filtered := ($pages | intersect $notHidden) }}
+    <!-- 更新日時順へ変更 -->
+    {{/*
     {{ $pag := .Paginate ($filtered) }}
+    */}}
+    <!-- 更新日時順へ変更 -->
+    {{ $pag := .Paginate ($filtered.ByLastmod.Reverse) }}
 
     <section class="article-list">
         {{ range $index, $element := $pag.Pages }}
